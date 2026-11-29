@@ -33,8 +33,6 @@ data = {
 }
 
 views = pd.DataFrame(data)
-
-# Function Call
 result = article_views(views)
 
 # Print Output
